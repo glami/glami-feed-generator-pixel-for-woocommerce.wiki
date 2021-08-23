@@ -11,6 +11,7 @@ Then, after you complete the purchase of the plugin by us, you should proceed to
 6. After the file is successfully uploaded, the “Activate” option will be displayed, which you select.
 
 **Plugin settings**
+
 Next, you will need to configure the plugin appropriately to produce the required XML file. More specifically:
 
 1. After activation, go to WooComerce Settings and then choose  “Integration”
@@ -24,6 +25,8 @@ Next, you will need to configure the plugin appropriately to produce the require
 9. Then fill in the size system you use in your online store, eg for the European system, “EU”.
 10. In the “Color” field, you also define the properties or classifications that correspond to the definition of color, if this property exists for some of your products.
 11. Similarly, in the next fields you can optionally state the properties or and classifications corresponding to the relevant information. Indicatively, if you want, you can download the corresponding file with the parameters and filters for Glami, where you will find the price lists for each property.
-12. The field “Gender” refers to one of the elements of Glami XML, the category text, which is defined as the path of each product (eg “<CATEGORYTEXT> Glami.gr | Women’s clothing and footwear | Women’s clothing | Dresses </CATEGORYTEXT> ”). If you are asked to show gender in categorytext, you have the option to declare it as a property in this field.
+12. The field “Gender” refers to one of the elements of Glami XML, the category text, which is defined as the path of each product (eg “<CATEGORYTEXT> Glami.gr | Women’s clothing and footwear | Women’s clothing | Dresses </CATEGORYTEXT> ”). 
+
+If you are asked to show gender in categorytext, you have the option to declare it as a property in this field.
 
 If you want the XML content to be refreshed immediately, click the “Generae feed” button located above the settings fields.
