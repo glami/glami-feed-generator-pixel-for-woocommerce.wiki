@@ -5,6 +5,8 @@ In case you want the XML output via cron job or WP CLI and not WP Cron, you need
 
 Cron:
 /usr/local/bin/php -d memory_limit=4G /home/www/example.com/wp-content/plugins/webexpert-glami-xml-feed/cron.php
+
+WP-CLI:
 wp glami generate
 
 ## What should I do if the pixel is not working?
