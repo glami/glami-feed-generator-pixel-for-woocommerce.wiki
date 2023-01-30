@@ -5,7 +5,7 @@ In case you want the XML output via cron job or WP CLI and not WP Cron, you need
 
 Cron:
 
-php -d memory_limit=4G /home/www/example.com/wp-content/plugins/webexpert-glami-xml-feed/cron.php
+php -d memory_limit=4G /home/www/example.com/wp-content/plugins/glami-feed-generator-pixel-for-woocommerce/cron.php
 
 WP-CLI:
 
